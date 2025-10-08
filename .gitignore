@@ -1,0 +1,38 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Vite / builds
+dist/
+*.local
+
+# Env & secrets
+.env
+.env.*
+server/.env
+server/.env.*
+backend/.env
+backend/.env.*
+
+# Logs & tmp
+logs/
+*.log
+tmp/
+server/tmp/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
